@@ -9,7 +9,6 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "-": "^0.0.1",
     "@prisma/client": "^5.0.0",
     "@react-google-maps/api": "^2.19.2",
     "@sanity/icons": "^3.4.0",
