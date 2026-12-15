@@ -11,7 +11,7 @@ const builder = imageUrlBuilder(client);
 export default function PropertyMainData(prop) {
 
    const property = prop.prop;
-
+   console.log(property.price)
    const [mainImage, setMainImage] = useState('')
 
    const [images, setImages] = useState([])
@@ -51,15 +51,16 @@ export default function PropertyMainData(prop) {
 
          ) : null}
          <h1 className="text-2xl">{property?.name}</h1>
-         {property && property.price ?
+         {property && property.price && property.price > 0 ? (
             <h2 className={`text-xl ${property?.currency === 'Pesos' ? 'text-blue-600' : 'text-green-600'}`}>
-               Valor: {property?.currency === 'Pesos' ? `$ ${property?.price}` : `U$D ${property?.price}` ? property?.price === 0 : 'Consulte'}
+               Valor: {property?.currency === 'Pesos' ? `$ ${property?.price}` : `U$D ${property?.price}`}
             </h2>
-            :
-            <h2 className={`text-2xl text-green-600`}>
+         ) : (
+            <h2 className="text-2xl text-green-600">
                Consulte
             </h2>
-         }
+         )}
+
          <h2 className="text-xl">{property?.operationType?.replace(/_/g, " ")}</h2>
 
          <div className="flex flex-wrap justify-center max-w-4xl gap-2">

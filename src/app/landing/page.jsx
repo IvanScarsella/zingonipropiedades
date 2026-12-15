@@ -5,7 +5,7 @@ import Image from "next/image";
 import { useGlobalContext } from "../../../context/store";
 import { useEffect, useState } from 'react';
 import logo from "../../../public/logo.png";
-import landing from "../../../public/landing.jpg";
+import landing from "../../../public/landing.jpeg";
 import FeaturedPropertiesCarousel from '../components/carousel/page'; // Si no lo usas, podrías quitarlo
 import imageUrlBuilder from "@sanity/image-url";
 import client from "@/src/sanity/lib/client";
@@ -104,16 +104,18 @@ export default function Landing() {
                     <Image
                         src={landing}
                         alt="logo"
-                        width={959}
-                        height={439}
-                        className="w-[480px] h-[220px] max-sm:h-auto transform bg-[#fff] mx-auto"
+                        width={864}
+                        height={1152}
+                        className="w-1/2 h-1/2 max-sm:h-auto transform bg-[#fff] mx-auto"
                         onClick={() => router.push('/')}
                     />
                 </div>
-                <p className="text-base w-1/2 max-sm:w-full">
-                    Martillera y corredora pública Nacional .U.N.L.P. Perito Jud.
-                    Colegio de Martilleros y Corredores públicos Dto Judicial de La Plata.
-                    Colegiada N°7588
+                <p className="text-base sm:text-lg md:text-2xl w-1/2 max-sm:w-full text-center">
+                    Sandra Zingoni <br />
+                    Col.7.588 <br />
+                    Dto Judicial La Plata <br />
+                    Martillera y Corredora Pública Nacional <br />
+                    Perito auxiliar de la Justicia. S.C.B.A.
                 </p>
             </div>
 
