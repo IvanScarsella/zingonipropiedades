@@ -51,7 +51,7 @@ export default function PropertyMainData(prop) {
 
          ) : null}
          <h1 className="text-2xl">{property?.name}</h1>
-         {property && property.price && property.price > 0 ? (
+         {property?.price && property.price > 0 ? (
             <h2 className={`text-xl ${property?.currency === 'Pesos' ? 'text-blue-600' : 'text-green-600'}`}>
                Valor: {property?.currency === 'Pesos' ? `$ ${property?.price}` : `U$D ${property?.price}`}
             </h2>

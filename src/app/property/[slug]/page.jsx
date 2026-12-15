@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import GoogleMap from "../../components/maps/page";
-import PropertyMainData from "../../components/propertyMainData/page";
+import PropertyMainData from "../../components/propertyMainData/PropertyMainData";
 
 import rooms_logo from "../../../../public/rooms_logo.png";
 import bathrooms_logo from "../../../../public/bathrooms_logo.png";
