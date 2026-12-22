@@ -125,7 +125,7 @@ export default function Landing() {
                 {buttons.map(button => (
                     <div
                         key={button.name}
-                        className="relative w-1/4 max-sm:w-full max-sm:max-h-40 cursor-pointer transition-all grayscale-[.4] hover:grayscale-[.1] text-gray-100 overflow-hidden zoom"
+                        className="relative w-1/4 max-sm:w-full max-sm:max-h-40 cursor-pointer transition-all grayscale-[.5] hover:grayscale-[.1] text-white font-bold overflow-hidden zoom"
                         onClick={button.onClick}
                     >
                         <Image
@@ -135,7 +135,7 @@ export default function Landing() {
                             height={1500}
                             className="w-full h-full object-cover hover:scale-110"
                         />
-                        <p className="absolute inset-0 flex items-center justify-center max-sm:text-4xl text-2xl 2xl:text-4xl text-center backdrop-contrast-125">
+                        <p className="absolute inset-0 flex items-center justify-center max-sm:text-4xl text-2xl 2xl:text-3xl text-center backdrop-contrast-125">
                             {button.name}
                         </p>
                     </div>
