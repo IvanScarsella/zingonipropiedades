@@ -18,6 +18,7 @@ export default function Landing() {
     const buttons = [
         { name: 'Ventas', image: 'https://static.wixstatic.com/media/8d96af_23eb09f032ec4ee68e39e861a5a66412~mv2.jpg', onClick: () => { router.push('/home'); setSelectedOperationType('Venta'); } },
         { name: 'Alquileres', image: 'https://static.wixstatic.com/media/8d96af_23eb09f032ec4ee68e39e861a5a66412~mv2.jpg', onClick: () => { router.push('/home'); setSelectedOperationType('Alquiler'); } },
+        { name: 'Alquileres Temporarios', image: 'https://static.wixstatic.com/media/8d96af_23eb09f032ec4ee68e39e861a5a66412~mv2.jpg', onClick: () => { router.push('/home'); setSelectedOperationType('Alquiler Temporario'); } },
     ];
 
     const clients = [
@@ -124,7 +125,7 @@ export default function Landing() {
                 {buttons.map(button => (
                     <div
                         key={button.name}
-                        className="relative w-5/12 max-sm:w-full cursor-pointer transition-all hover:grayscale-[.5] text-white overflow-hidden zoom"
+                        className="relative w-1/4 max-sm:w-full max-sm:max-h-40 cursor-pointer transition-all grayscale-[.4] hover:grayscale-[.1] text-gray-100 overflow-hidden zoom"
                         onClick={button.onClick}
                     >
                         <Image
@@ -134,7 +135,7 @@ export default function Landing() {
                             height={1500}
                             className="w-full h-full object-cover hover:scale-110"
                         />
-                        <p className="absolute inset-0 flex items-center justify-center text-4xl lg:text-6xl backdrop-contrast-125">
+                        <p className="absolute inset-0 flex items-center justify-center max-sm:text-4xl text-2xl 2xl:text-4xl text-center backdrop-contrast-125">
                             {button.name}
                         </p>
                     </div>
